@@ -104,5 +104,8 @@ int main()
         return -2;
     }
 
+	cout << "For github" << endl;
+
     return 0;
+
 }
