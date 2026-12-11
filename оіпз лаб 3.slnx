@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../оіпз юніт тест/оіпз юніт тест/оіпз юніт тест.vcxproj" Id="63bbe1d3-35ab-7ceb-7082-ad894e14e1bd" />
+  <Project Path="оіпз лаб 3/оіпз лаб 3.vcxproj" Id="db97d315-7564-4dcc-9bb9-c4afff36b863" />
+</Solution>
